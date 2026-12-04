@@ -1,0 +1,17 @@
+{
+  "name": "Addis Study & Weather",
+  "short_name": "Addis Notes",
+  "description": "Daily local weather, study notes, and private community resource access.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F5EE",
+  "theme_color": "#10281F",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
